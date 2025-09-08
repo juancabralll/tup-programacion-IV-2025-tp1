@@ -1,0 +1,15 @@
+GET http://localhost:3000
+
+###
+// calculo
+POST http://localhost:3000/calculo
+content-Type: application/json
+
+{
+    "base": 2,
+    "altura": 3
+}
+
+###
+//verificacion
+GET http://localhost:3000/calculo/verificacion
