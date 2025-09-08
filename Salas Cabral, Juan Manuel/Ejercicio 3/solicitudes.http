@@ -1,0 +1,25 @@
+//Hola mundo
+GET http://localhost:3000
+
+
+###
+//agregar tarea
+POST http://localhost:3000/tareas/nueva
+content-Type: application/json
+
+{
+    "tipo": "",
+    "estado": ""
+}
+
+###
+//todas las tareas
+GET http://localhost:3000/Tareas
+
+### 
+//las tareas completadas
+GET http://localhost:3000/completadas
+
+###
+//las tareas no completadas
+GET http://localhost:3000/noCompletadas     
