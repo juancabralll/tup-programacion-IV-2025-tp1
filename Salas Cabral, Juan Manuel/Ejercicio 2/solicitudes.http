@@ -1,0 +1,16 @@
+//Todos los alumnos
+GET http://localhost:3000/Alumnos
+
+###
+//Agregar alumno
+POST http://localhost:3000/Alumno
+content-Type: application/json
+
+{
+    "nombre": "Juan",
+    "notas": [5, 0, 3]
+}
+
+###
+// Condicion de los alumnos
+GET http://localhost:3000/Condicion
